@@ -1,0 +1,8 @@
+{
+  "slug": "leasing-promo-page",
+  "status": "validation_passed",
+  "next_agent": "none",
+  "prd_path": "docs/requirements/leasing-promo-page.md",
+  "source_of_truth": "numbered_requirements",
+  "validation_path": "docs/requirements/leasing-promo-page.validation.md"
+}

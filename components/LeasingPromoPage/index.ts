@@ -1,0 +1,1 @@
+export { LeasingPromoPage } from './LeasingPromoPage'

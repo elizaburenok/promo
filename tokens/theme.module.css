@@ -1,0 +1,63 @@
+:global(:root) {
+  --color-page: #ffffff;
+  --color-bg: #f4f4f4;
+  /* Promo calculator wash — near DS lavender-gray panels */
+  --color-bg-soft: #f3f2f8;
+  --color-surface: #ffffff;
+  --color-surface-muted: #e7dbfd;
+  --color-container-subtle: rgba(25, 25, 25, 0.05);
+  --color-text: #222222;
+  --color-text-secondary: #191919;
+  --color-text-muted: #676767;
+  --color-text-inverse: #ffffff;
+  --color-accent: #835de1;
+  --color-success: #14804a;
+  --color-danger: #d84d4d;
+  --color-border: #e1e1e1;
+  --color-border-translucent: rgba(25, 25, 25, 0.2);
+  --color-range-track: rgba(25, 25, 25, 0.25);
+  --color-avatar-bg: #c8e6f5;
+  --color-partner-badge: #ffdd2d;
+
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-7: 40px;
+  --space-8: 48px;
+
+  --radius-xs: 12px;
+  --radius-sm: 16px;
+
+  --font-family-primary: 'TT Norms Tochka Extended', 'TT Norms', -apple-system, BlinkMacSystemFont,
+    'Segoe UI', sans-serif;
+  --font-size-xs: 12px;
+  --font-size-sm: 14px;
+  --font-size-md: 16px;
+  --font-size-lg: 18px;
+  --font-size-xl: 24px;
+  --font-size-2xl: 30px;
+  --font-size-3xl: 42px;
+  --font-size-4xl: 48px;
+  --font-size-body: 18px;
+  --line-height-body: 24px;
+
+  --shadow-soft: 0 20px 40px rgba(0, 0, 0, 0.1);
+  --shadow-range-thumb: 0 2px 8px rgba(0, 0, 0, 0.14);
+
+  /* Layout (promo shell — maps to DS spacing where possible) */
+  --layout-shell-max: 1440px;
+  --layout-content-max: 720px;
+  --layout-page-padding-x: var(--space-5);
+  --layout-page-padding-top: calc(var(--space-6) + var(--space-2));
+  --layout-section-gap: var(--space-8);
+  --layout-sticky-offset: calc(var(--space-8) + var(--space-8) + var(--space-6));
+  --control-height-primary: 50px;
+  --control-width-cta-max: 335px;
+  --layout-sticky-stack-gap: calc((var(--space-2) + var(--space-3)) / 2);
+
+  /* Promo partner tiles — monogram mark (square) */
+  --partner-logo-mark-size: var(--space-8);
+}
