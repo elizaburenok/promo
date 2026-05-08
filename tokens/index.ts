@@ -15,4 +15,18 @@ export const calculatorTokens = {
    * (приближение для зависимости от срока/переплаты).
    */
   leaseFinanceVatFactor: 0.2,
+  /**
+   * Средний платёж для сезонного графика как доля от аннуитетного (упрощённая модель).
+   */
+  seasonalToAnnuityFactor: 0.92,
 } as const
+
+/** Множители для отображения налоговых выгод по режиму учёта (демо-модель). */
+export const calculatorTaxModeTokens = {
+  osn: { vatDisplayFactor: 1, profitTaxDisplayFactor: 1 },
+  usn: { vatDisplayFactor: 0, profitTaxDisplayFactor: 0.75 },
+} as const
+
+export type CalculatorTaxModeId = keyof typeof calculatorTaxModeTokens
+
+export type PaymentScenarioId = 'annuity' | 'decreasing' | 'seasonal'
