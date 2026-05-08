@@ -4,7 +4,7 @@
 
 **Настройки репозитория:** в Settings → Pages источник публикации должен быть **GitHub Actions** (ветка `main` запускает workflow `Deploy to GitHub Pages`).
 
-В `dist` попадают `404.html` (копия `index.html` для SPA на Pages) и `.nojekyll`. Сборка с **`base: './'`** подключает ассеты относительно URL страницы; в продакшене **basename** React Router берётся из первого сегмента пути (например `/promo` для `…/github.io/promo/`), см. [`src/main.tsx`](src/main.tsx).
+В `dist` попадают `404.html` (копия `index.html` для SPA на Pages) и `.nojekyll`. В продакшене **`base: '/promo/'`**, чтобы скрипты и стили открывались и по адресу `…/promo`, и по `…/promo/` (относительные `./assets/` при отсутствии завершающего слэша ломаются). **basename** React Router берётся из `import.meta.env.BASE_URL`, см. [`src/main.tsx`](src/main.tsx).
 
 ---
 
