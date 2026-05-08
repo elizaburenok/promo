@@ -3,10 +3,11 @@ import path from 'node:path'
 import { defineConfig } from 'vite'
 import react from '@vitejs/plugin-react'
 
-// Production builds use repo subpath for GitHub Pages; local dev keeps "/" root.
+// Production uses relative asset URLs (`./`) so JS/CSS load under any host/path
+// (GitHub project page, preview, or future custom domain). Router basename is set in main.tsx.
 // https://vite.dev/config/shared-options.html#base
 export default defineConfig(({ command }) => ({
-  base: command === 'build' ? '/promo-page/' : '/',
+  base: command === 'build' ? './' : '/',
   plugins: [
     react(),
     {

@@ -2,9 +2,9 @@
 
 Продакшен-сборка: [GitHub Pages](https://elizaburenok.github.io/promo-page/).
 
-**Настройки репозитория:** в Settings → Pages источник публикации должен быть **GitHub Actions** (ветка `main` запускает workflow `Deploy to GitHub Pages`). Сборка использует `base: /promo-page/` в [`vite.config.ts`](vite.config.ts); при переименовании репозитория обновите этот путь.
+**Настройки репозитория:** в Settings → Pages источник публикации должен быть **GitHub Actions** (ветка `main` запускает workflow `Deploy to GitHub Pages`).
 
-В `dist` попадают `404.html` (копия `index.html` для SPA на Pages) и `.nojekyll`.
+В `dist` попадают `404.html` (копия `index.html` для SPA на Pages) и `.nojekyll`. Сборка с **`base: './'`** подключает ассеты относительно URL страницы; в продакшене **basename** React Router берётся из первого сегмента пути (например `/promo-page` для `…/github.io/promo-page/`), см. [`src/main.tsx`](src/main.tsx).
 
 ---
 
