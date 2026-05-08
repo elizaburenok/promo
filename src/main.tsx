@@ -6,7 +6,7 @@ import App from './App.tsx'
 
 /**
  * With Vite `base: './'`, `import.meta.env.BASE_URL` is not a real path for GitHub project pages.
- * Use the first URL segment as basename (e.g. /promo-page for …/github.io/promo-page/).
+ * Use the first URL segment as basename (e.g. /promo for …/github.io/promo/).
  */
 function routerBasename(): string | undefined {
   if (import.meta.env.DEV) {

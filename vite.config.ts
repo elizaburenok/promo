@@ -1,4 +1,4 @@
-import { copyFileSync } from 'node:fs'
+import { copyFileSync, writeFileSync } from 'node:fs'
 import path from 'node:path'
 import { defineConfig } from 'vite'
 import react from '@vitejs/plugin-react'
@@ -17,6 +17,7 @@ export default defineConfig(({ command }) => ({
         const index = path.resolve(__dirname, 'dist/index.html')
         const notFound = path.resolve(__dirname, 'dist/404.html')
         copyFileSync(index, notFound)
+        writeFileSync(path.resolve(__dirname, 'dist/.nojekyll'), '')
       },
     },
   ],
