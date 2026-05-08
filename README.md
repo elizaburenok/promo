@@ -1,4 +1,14 @@
-# React + TypeScript + Vite
+# Лизинг — промо-страница (promo-page)
+
+Продакшен-сборка: [GitHub Pages](https://elizaburenok.github.io/promo-page/).
+
+**Настройки репозитория:** в Settings → Pages источник публикации должен быть **GitHub Actions** (ветка `main` запускает workflow `Deploy to GitHub Pages`). Сборка использует `base: /promo-page/` в [`vite.config.ts`](vite.config.ts); при переименовании репозитория обновите этот путь.
+
+В `dist` попадают `404.html` (копия `index.html` для SPA на Pages) и `.nojekyll`.
+
+---
+
+## React + TypeScript + Vite
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
 
